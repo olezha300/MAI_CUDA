@@ -1,0 +1,27 @@
+{
+    "configurations": [
+        {
+            "name": "Mac-CUDA-IntelliSense",
+            "includePath": [
+                "${workspaceFolder}/**"
+            ],
+            "defines": [
+                "__CUDACC__",
+                "__host__=",
+                "__device__=",
+                "__global__=",
+                "__shared__=",
+                "__constant__="
+            ],
+            "compilerPath": "/usr/bin/clang", 
+            "compilerArgs": [
+                "-nocudalib",
+                "-nocudainc"
+            ],
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "macos-clang-x64" 
+        }
+    ],
+    "version": 4
+}

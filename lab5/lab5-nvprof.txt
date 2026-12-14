@@ -1,0 +1,8 @@
+==1765== NVPROF is profiling process 1765, command: /tmp/tmprl52ljja/lab5-profile
+==1765== Profiling application: /tmp/tmprl52ljja/lab5-profile
+==1765== Profiling result:
+            Type  Time(%)      Time     Calls       Avg       Min       Max  Name
+ GPU activities:   83.50%  1.3721ms        65  21.109us  4.7040us  22.016us  mergeNeighbors(int*, int, int)
+                    5.92%  97.310us         1  97.310us  97.310us  97.310us  sortTiles(int*, int, int)
+                    5.48%  89.982us         1  89.982us  89.982us  89.982us  [CUDA memcpy HtoD]
+                    5.10%  83.839us         1  83.839us  83.839us  83.839us  [CUDA memcpy DtoH]
