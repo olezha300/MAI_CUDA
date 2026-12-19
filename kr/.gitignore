@@ -1,0 +1,12 @@
+/kp
+/kp_cpu
+/kp_bench
+/unit
+/results/
+/*.zip
+/*.tar
+__pycache__/
+*.data
+!textures/floor.data
+/kp_profile
+.venv/
